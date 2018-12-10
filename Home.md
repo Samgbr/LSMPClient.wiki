@@ -9,7 +9,7 @@ This application is a client-side application for LSMPServiceRS server-side code
 + Welcome.js - login screen
 + Search.js - Customer home page (search book)
 + Order.js - Creating order
-+ Ordes.js - shows customer orders
++ Orders.js - shows customer orders
 + creview.js - creating book reviews
 + reviews.js - listing book reviews
 + profile.js - shows customer profile
